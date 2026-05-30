@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <link rel="stylesheet" href="./css/reset.css" />
+    <link rel="stylesheet" href="./css/styles.css" />
+    <title>Test-Design</title>
+  </head>
+  <body>
+    <section class="form-holder">
+      <div class="form-card">
+        <div class="form-header">
+          <h3 class="premium">Premium</h3>
+          <h3 class="price">$199<span class="month">/month</span></h3>
+        </div>
+        <p class="grey-text">Faster Instagram Growth</p>
+        <form action="#" class="form">
+          <div>
+            <input type="email" placeholder="Email" />
+          </div>
+          <div>
+            <input type="text" placeholder="Cardholder Name" />
+          </div>
+          <div class="card-number">
+            <input type="number" placeholder="Card Number" />
+            <div class="card-icon"><img src="./images/card-icon.svg" /></div>
+          </div>
+          <div>
+            <div class="card-date-cvv">
+              <div class="card-date">
+                <input
+                  placeholder="Date"
+                  type="text"
+                  onfocus="this.type = 'date'"
+                  id="date"
+                />
+                <!-- <input type="date" placeholder="Date" /> -->
+              </div>
+              <div class="card-cvv">
+                <input type="number" placeholder="CVV" />
+              </div>
+            </div>
+          </div>
+          <div class="user-country-zip">
+            <div class="user-country">
+              <select id="Country" name="Country">
+                <option value="Country" selected>Country</option>
+              </select>
+            </div>
+            <div class="country-zip">
+              <input type="number" placeholder="Zip" />
+            </div>
+          </div>
+          <div>
+            <input type="text" placeholder="Discount Code" />
+          </div>
+          <div class="terms-and-conditions-holder">
+            <div>
+              <input type="checkbox" class="checkbox" />
+            </div>
+            <div class="terms-and-conditions">
+              <div class="regular-text"><p>I accept the</p></div>
+              <div class="red-text"><a href="#">Terms of Service</a></div>
+              <div class="regular-text"><p>and</p></div>
+              <div class="red-text"><a href="#">Privacy Policy</a></div>
+            </div>
+          </div>
+          <div class="btn-holder">
+          <button type="submit" class="submit-btn">Get started  <span class="divider">|</span>  $199 <span class="old-price">$249</span>
+        </button></div>
+        </form>
+
+        <div class="red-link"><a href="#">Have a coupon?</a></div>
+      </div>
+    </section>
+  </body>
+</html>
