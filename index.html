@@ -54,8 +54,10 @@
             <input type="text" placeholder="Discount Code" />
           </div>
           <div class="terms-and-conditions-holder">
-            <div>
-              <input type="checkbox" class="checkbox" />
+            <div class="custom-checkbox" tabindex="0" onclick="this.classList.toggle('checked')">
+              <!-- <label for="check" class="checkbox-div">
+                <input type="checkbox" id="check" class="checkbox" checked />
+              </label> -->
             </div>
             <div class="terms-and-conditions">
               <div class="regular-text"><p>I accept the</p></div>
@@ -65,8 +67,11 @@
             </div>
           </div>
           <div class="btn-holder">
-          <button type="submit" class="submit-btn">Get started  <span class="divider">|</span>  $199 <span class="old-price">$249</span>
-        </button></div>
+            <button type="submit" class="submit-btn">
+              Get started <span class="divider">|</span> $199
+              <span class="old-price">$249</span>
+            </button>
+          </div>
         </form>
 
         <div class="red-link"><a href="#">Have a coupon?</a></div>
